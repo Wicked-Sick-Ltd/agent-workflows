@@ -2,8 +2,9 @@
 name: red-team-review
 description: >-
   Use before shipping a claim, public copy, pricing, legal or investor
-  statement, launch, cutover or big merge, or when the owner asks for an
-  adversarial review, devil's advocate, fact-check or pre-mortem.
+  statement, launch, cutover or big merge, before any public reply that
+  describes one of our published skills or processes, or when the owner asks for
+  an adversarial review, devil's advocate, fact-check or pre-mortem.
 ---
 # Red-team review: adversarial fact-check + pre-mortem
 
@@ -48,6 +49,14 @@ The prosecutor and the defender are separate workers, launched together, so neit
 - FAILS and UNPROVEN items go back to the author. When the author has fixed them, run one re-review (round 2) of only the changed statements, with the same judge rules.
 - If anything still FAILS or is UNPROVEN after round 2, stop. A human decides: the owner, or whoever owns that claim or plan. Send them the verdict table and both rounds' evidence.
 - Never run a round 3. Extra rounds mostly turn up nitpicks.
+
+## 6. Public replies about our own skills and processes
+Added 7 Dec 2026 (owner approved) after a public reply described a round cap the published skill didn't have yet.
+- Before a public post or reply describes how one of our published skills, processes or products works, open the current published version (the repo copy if the skill is published from a repo) and check each claim in the reply against it.
+- Every claim must be in the published text as it stands now, not in a plan, a local draft or what we intend to add.
+- If a claim isn't there yet, either update and publish the skill first and then send the reply, or cut the claim from the reply.
+- Note the skill version or commit you checked against in the draft's notes.
+- This is a light check, not a full debate: no prosecutor or defender is needed unless the reply also makes claims about money, legal matters, security or customers.
 
 ## Guardrails
 - Cite sources for every verdict, and never invent evidence. Unknown means UNPROVEN.
