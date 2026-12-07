@@ -45,6 +45,8 @@ owns a short name, Grok lists these as `/agent-workflows:ultracode`,
 This repository registers the plugin in `.claude-plugin/marketplace.json`.
 Grok reads that catalogue.
 
+Host manifests for Cursor (`.cursor-plugin/plugin.json`), Codex (`.codex-plugin/plugin.json`) and Copilot (`.github/plugin/plugin.json` and `.plugin/plugin.json`) sit next to the Claude manifest. Each one points `skills` at `./skills/`.
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
