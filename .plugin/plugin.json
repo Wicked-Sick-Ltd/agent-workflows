@@ -1,0 +1,20 @@
+{
+  "name": "agent-workflows",
+  "version": "1.2.0",
+  "description": "Grok Build skills for multi-agent engineering and generic agent work: ultracode (scope, understand, change and verify with parallel isolated agents), ultrareview (adversarial review council with rebuttal and judge; read-only by default), directory-submission-pack (route public directory listings and check copy before anything goes public), say-it-then-do-it (every commitment is done and shown, or handed back with a reason) and red-team-review (adversarial fact-check and pre-mortem before a claim, launch or big merge; prosecutor and defender are separate agents). Five skills. Never widens your existing permissions or merge rules.",
+  "author": {
+    "name": "Wicked Sick Ltd",
+    "url": "https://wickedsick.com"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/Wicked-Sick-Ltd/agent-workflows",
+  "homepage": "https://github.com/Wicked-Sick-Ltd/agent-workflows",
+  "keywords": [
+    "grok",
+    "agents",
+    "code-review",
+    "red-team",
+    "workflow"
+  ],
+  "skills": "./skills/"
+}
