@@ -43,6 +43,12 @@ The prosecutor and the defender are separate workers, launched together, so neit
 - Nothing ships on HOLD. FAILS items go back to the author, not to the reviewer.
 - That overall result is a recommendation to the author. This skill reports and does not merge, push or deploy. It does not change hold or approval rules. Your normal PR and merge process still governs how it lands.
 
+## 5. Round cap and human escalation
+- Round 1 is the single debate in section 2: prosecutor and defender run once and the judge rules. Don't re-run the debate to argue a verdict.
+- FAILS and UNPROVEN items go back to the author. When the author has fixed them, run one re-review (round 2) of only the changed statements, with the same judge rules.
+- If anything still FAILS or is UNPROVEN after round 2, stop. A human decides: the owner, or whoever owns that claim or plan. Send them the verdict table and both rounds' evidence.
+- Never run a round 3. Extra rounds mostly turn up nitpicks.
+
 ## Guardrails
 - Cite sources for every verdict, and never invent evidence. Unknown means UNPROVEN.
 - Reviewing doesn't widen permissions: the same hold and approval rules apply.
